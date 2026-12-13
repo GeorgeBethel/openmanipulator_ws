@@ -81,7 +81,7 @@ openmanipulator_ws/
 
 ## Author
 
-**George Bethel**: [GitHub](https://github.com/GeorgeBethel)
+**George Bethel**: [GitHub](https://github.com/GeorgeBethel), **Medium Article**: [Medium](https://medium.com/@georgebethel5/getting-started-with-ros-on-hardware-fast-part-1-b91d39d12166)
 
 
 
